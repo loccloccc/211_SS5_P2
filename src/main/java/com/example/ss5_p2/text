@@ -1,0 +1,9 @@
+| Chức năng                         | Method | URL                    | Query params                 | Success        | Error           |
+| --------------------------------- | ------ | ---------------------- | ---------------------------- | -------------- | --------------- |
+| Lấy danh sách sách                | GET    | `/books`               | `page=1&limit=10&author=abc` | 200 OK         | 400 Bad Request |
+| Thêm sách mới                     | POST   | `/books`               | Không                        | 201 Created    | 400 Bad Request |
+| Cập nhật số lượng sách            | PATCH  | `/books/{id}/quantity` | Không                        | 200 OK         | 404 Not Found   |
+| Xóa sách                          | DELETE | `/books/{id}`          | Không                        | 204 No Content | 404 Not Found   |
+| Lấy danh sách thẻ mượn của 1 sách | GET    | `/books/{id}/loans`    | Không                        | 200 OK         | 404 Not Found   |
+| Tạo thẻ mượn mới                  | POST   | `/loans`               | Không                        | 201 Created    | 400 / 404       |
+| Trả sách                          | PATCH  | `/loans/{id}/return`   | Không                        | 200 OK         | 404 Not Found   |
